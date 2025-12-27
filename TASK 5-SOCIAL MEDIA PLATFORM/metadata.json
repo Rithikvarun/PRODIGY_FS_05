@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Social Platform",
+  "description": "A high-performance social media application with AI-powered features, user profiles, rich media posts, and real-time interaction simulations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
